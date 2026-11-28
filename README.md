@@ -8,10 +8,11 @@ A curated index of complete, Apache-2.0-licensed applications generated on [ceni
 
 _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status pages._
 
-**[Open source business software →](categories/business-tools.md)** (61 apps)
+**[Open source business software →](categories/business-tools.md)** (62 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Yakeword Keyphrase Extractor](https://github.com/Cenius-ai/yakeword-keyphrase-extractor-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/yakeword-keyphrase-extractor-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/yakeword-keyphrase-extractor?ref=gh&utm_campaign=yakeword-keyphrase-extractor-webapp) |
 | [Deskline Requester Ticket Inbox](https://github.com/Cenius-ai/deskline-requester-ticket-inbox-django) | Django | [GIF](https://github.com/Cenius-ai/deskline-requester-ticket-inbox-django/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/deskline-requester-ticket-inbox?ref=gh&utm_campaign=deskline-requester-ticket-inbox-django) |
 | [Releasesmith Changelog Generator](https://github.com/Cenius-ai/releasesmith-changelog-generator-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/releasesmith-changelog-generator-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/releasesmith-changelog-generator?ref=gh&utm_campaign=releasesmith-changelog-generator-fastapi) |
 | [Postbox Newsletter Manager](https://github.com/Cenius-ai/postbox-newsletter-manager-flask) | Flask | [GIF](https://github.com/Cenius-ai/postbox-newsletter-manager-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/postbox-newsletter-manager?ref=gh&utm_campaign=postbox-newsletter-manager-flask) |
