@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [BezelCue](https://github.com/Cenius-ai/bezelcue-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/bezelcue-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bezelcue?ref=gh&utm_campaign=bezelcue-webapp) |
+| [GaugeGrove](https://github.com/Cenius-ai/gaugegrove-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/gaugegrove-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/gaugegrove?ref=gh&utm_campaign=gaugegrove-webapp) |
 | [PebbleSort](https://github.com/Cenius-ai/pebblesort-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/pebblesort-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pebblesort?ref=gh&utm_campaign=pebblesort-webapp) |
 | [KubbsTally](https://github.com/Cenius-ai/kubbstally-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/kubbstally-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/kubbstally?ref=gh&utm_campaign=kubbstally-webapp) |
 | [SloydBench](https://github.com/Cenius-ai/sloydbench-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/sloydbench-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sloydbench?ref=gh&utm_campaign=sloydbench-webapp) |
