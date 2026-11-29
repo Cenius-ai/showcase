@@ -206,10 +206,12 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (87 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (89 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Runcurves Training Run Comparer](https://github.com/Cenius-ai/runcurves-training-run-comparer-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/runcurves-training-run-comparer-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/runcurves-training-run-comparer?ref=gh&utm_campaign=runcurves-training-run-comparer-webapp) |
+| [Stocklens Warehouse Pick Lists](https://github.com/Cenius-ai/stocklens-warehouse-pick-lists-vite) | Vite | [GIF](https://github.com/Cenius-ai/stocklens-warehouse-pick-lists-vite/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stocklens-warehouse-pick-lists?ref=gh&utm_campaign=stocklens-warehouse-pick-lists-vite) |
 | [Readscore Readability Analyzer](https://github.com/Cenius-ai/readscore-readability-analyzer-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/readscore-readability-analyzer-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/readscore-readability-analyzer?ref=gh&utm_campaign=readscore-readability-analyzer-webapp) |
 | [Huddlecast Async Standup](https://github.com/Cenius-ai/huddlecast-async-standup-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/huddlecast-async-standup-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/huddlecast-async-standup?ref=gh&utm_campaign=huddlecast-async-standup-nodejs) |
 | [Kafkalens Topic Browser](https://github.com/Cenius-ai/kafkalens-topic-browser-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/kafkalens-topic-browser-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/kafkalens-topic-browser?ref=gh&utm_campaign=kafkalens-topic-browser-webapp) |
@@ -454,10 +456,11 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (122 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (123 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [PedalGrid](https://github.com/Cenius-ai/pedalgrid-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/pedalgrid-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pedalgrid?ref=gh&utm_campaign=pedalgrid-webapp) |
 | [BezelCue](https://github.com/Cenius-ai/bezelcue-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bezelcue-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bezelcue?ref=gh&utm_campaign=bezelcue-webapp) |
 | [GaugeGrove](https://github.com/Cenius-ai/gaugegrove-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/gaugegrove-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/gaugegrove?ref=gh&utm_campaign=gaugegrove-webapp) |
 | [PebbleSort](https://github.com/Cenius-ai/pebblesort-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/pebblesort-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pebblesort?ref=gh&utm_campaign=pebblesort-webapp) |
