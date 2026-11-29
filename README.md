@@ -206,10 +206,11 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (86 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (87 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Readscore Readability Analyzer](https://github.com/Cenius-ai/readscore-readability-analyzer-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/readscore-readability-analyzer-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/readscore-readability-analyzer?ref=gh&utm_campaign=readscore-readability-analyzer-webapp) |
 | [Huddlecast Async Standup](https://github.com/Cenius-ai/huddlecast-async-standup-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/huddlecast-async-standup-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/huddlecast-async-standup?ref=gh&utm_campaign=huddlecast-async-standup-nodejs) |
 | [Kafkalens Topic Browser](https://github.com/Cenius-ai/kafkalens-topic-browser-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/kafkalens-topic-browser-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/kafkalens-topic-browser?ref=gh&utm_campaign=kafkalens-topic-browser-webapp) |
 | [Datacheck Quality Monitor](https://github.com/Cenius-ai/datacheck-quality-monitor-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/datacheck-quality-monitor-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/datacheck-quality-monitor?ref=gh&utm_campaign=datacheck-quality-monitor-webapp) |
