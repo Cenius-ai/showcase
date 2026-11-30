@@ -4,6 +4,7 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [StipuleSort](https://github.com/Cenius-ai/stipulesort-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/stipulesort-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stipulesort?ref=gh&utm_campaign=stipulesort-webapp) |
 | [PedalGrid](https://github.com/Cenius-ai/pedalgrid-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/pedalgrid-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pedalgrid?ref=gh&utm_campaign=pedalgrid-webapp) |
 | [BezelCue](https://github.com/Cenius-ai/bezelcue-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/bezelcue-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bezelcue?ref=gh&utm_campaign=bezelcue-webapp) |
 | [GaugeGrove](https://github.com/Cenius-ai/gaugegrove-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/gaugegrove-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/gaugegrove?ref=gh&utm_campaign=gaugegrove-webapp) |
