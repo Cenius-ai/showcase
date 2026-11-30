@@ -337,10 +337,11 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
-**[Open source CMS and media apps →](categories/content-media.md)** (55 apps)
+**[Open source CMS and media apps →](categories/content-media.md)** (56 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Narrowcast Audiobook Library Shelf](https://github.com/Cenius-ai/narrowcast-audiobook-library-shelf-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/narrowcast-audiobook-library-shelf-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/narrowcast-audiobook-library-shelf?ref=gh&utm_campaign=narrowcast-audiobook-library-shelf-fastapi) |
 | [Beanbrew Coffee Journal](https://github.com/Cenius-ai/beanbrew-coffee-journal-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/beanbrew-coffee-journal-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/beanbrew-coffee-journal?ref=gh&utm_campaign=beanbrew-coffee-journal-nodejs) |
 | [Mealgrid Weekly Meal Planner](https://github.com/Cenius-ai/mealgrid-weekly-meal-planner-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/mealgrid-weekly-meal-planner-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/mealgrid-weekly-meal-planner?ref=gh&utm_campaign=mealgrid-weekly-meal-planner-fastapi) |
 | [Feedharbor Offline RSS Reader](https://github.com/Cenius-ai/feedharbor-offline-rss-reader-flask) | Flask | [GIF](https://github.com/Cenius-ai/feedharbor-offline-rss-reader-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/feedharbor-offline-rss-reader?ref=gh&utm_campaign=feedharbor-offline-rss-reader-flask) |
