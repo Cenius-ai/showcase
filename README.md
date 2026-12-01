@@ -459,10 +459,12 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (124 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (126 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [BuntingFold](https://github.com/Cenius-ai/buntingfold-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/buntingfold-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/buntingfold?ref=gh&utm_campaign=buntingfold-webapp) |
+| [ChineGauge](https://github.com/Cenius-ai/chinegauge-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/chinegauge-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/chinegauge?ref=gh&utm_campaign=chinegauge-webapp) |
 | [StipuleSort](https://github.com/Cenius-ai/stipulesort-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stipulesort-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stipulesort?ref=gh&utm_campaign=stipulesort-webapp) |
 | [PedalGrid](https://github.com/Cenius-ai/pedalgrid-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/pedalgrid-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pedalgrid?ref=gh&utm_campaign=pedalgrid-webapp) |
 | [BezelCue](https://github.com/Cenius-ai/bezelcue-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bezelcue-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bezelcue?ref=gh&utm_campaign=bezelcue-webapp) |
