@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [BuntingFold](https://github.com/Cenius-ai/buntingfold-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/buntingfold-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/buntingfold?ref=gh&utm_campaign=buntingfold-webapp) |
+| [ChineGauge](https://github.com/Cenius-ai/chinegauge-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/chinegauge-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/chinegauge?ref=gh&utm_campaign=chinegauge-webapp) |
 | [StipuleSort](https://github.com/Cenius-ai/stipulesort-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/stipulesort-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stipulesort?ref=gh&utm_campaign=stipulesort-webapp) |
 | [PedalGrid](https://github.com/Cenius-ai/pedalgrid-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/pedalgrid-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pedalgrid?ref=gh&utm_campaign=pedalgrid-webapp) |
 | [BezelCue](https://github.com/Cenius-ai/bezelcue-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/bezelcue-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bezelcue?ref=gh&utm_campaign=bezelcue-webapp) |
