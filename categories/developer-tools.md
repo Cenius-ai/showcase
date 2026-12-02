@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [MoltGrid](https://github.com/Cenius-ai/moltgrid-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/moltgrid-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/moltgrid?ref=gh&utm_campaign=moltgrid-webapp) |
+| [TieOffBook](https://github.com/Cenius-ai/tieoffbook-webapp) | book command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/tieoffbook-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/tieoffbook?ref=gh&utm_campaign=tieoffbook-webapp) |
 | [BuntingFold](https://github.com/Cenius-ai/buntingfold-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/buntingfold-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/buntingfold?ref=gh&utm_campaign=buntingfold-webapp) |
 | [ChineGauge](https://github.com/Cenius-ai/chinegauge-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/chinegauge-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/chinegauge?ref=gh&utm_campaign=chinegauge-webapp) |
 | [StipuleSort](https://github.com/Cenius-ai/stipulesort-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/stipulesort-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stipulesort?ref=gh&utm_campaign=stipulesort-webapp) |
