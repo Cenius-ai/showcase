@@ -459,10 +459,11 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (128 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (129 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [CairnCast](https://github.com/Cenius-ai/cairncast-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/cairncast-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/cairncast?ref=gh&utm_campaign=cairncast-webapp) |
 | [MoltGrid](https://github.com/Cenius-ai/moltgrid-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/moltgrid-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/moltgrid?ref=gh&utm_campaign=moltgrid-webapp) |
 | [TieOffBook](https://github.com/Cenius-ai/tieoffbook-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/tieoffbook-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/tieoffbook?ref=gh&utm_campaign=tieoffbook-webapp) |
 | [BuntingFold](https://github.com/Cenius-ai/buntingfold-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/buntingfold-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/buntingfold?ref=gh&utm_campaign=buntingfold-webapp) |
