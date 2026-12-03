@@ -459,10 +459,11 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (130 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (131 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [YardageEye](https://github.com/Cenius-ai/yardageeye-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/yardageeye-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/yardageeye?ref=gh&utm_campaign=yardageeye-webapp) |
 | [BeadBay](https://github.com/Cenius-ai/beadbay-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/beadbay-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/beadbay?ref=gh&utm_campaign=beadbay-webapp) |
 | [CairnCast](https://github.com/Cenius-ai/cairncast-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/cairncast-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/cairncast?ref=gh&utm_campaign=cairncast-webapp) |
 | [MoltGrid](https://github.com/Cenius-ai/moltgrid-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/moltgrid-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/moltgrid?ref=gh&utm_campaign=moltgrid-webapp) |
