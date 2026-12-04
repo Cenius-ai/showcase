@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [HollowNeedle](https://github.com/Cenius-ai/hollowneedle-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/hollowneedle-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/hollowneedle?ref=gh&utm_campaign=hollowneedle-webapp) |
+| [InkwellLedger](https://github.com/Cenius-ai/inkwellledger-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/inkwellledger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/inkwellledger?ref=gh&utm_campaign=inkwellledger-webapp) |
 | [YardageEye](https://github.com/Cenius-ai/yardageeye-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/yardageeye-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/yardageeye?ref=gh&utm_campaign=yardageeye-webapp) |
 | [BeadBay](https://github.com/Cenius-ai/beadbay-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/beadbay-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/beadbay?ref=gh&utm_campaign=beadbay-webapp) |
 | [CairnCast](https://github.com/Cenius-ai/cairncast-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/cairncast-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/cairncast?ref=gh&utm_campaign=cairncast-webapp) |
