@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [TuftGauge](https://github.com/Cenius-ai/tuftgauge-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/tuftgauge-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/tuftgauge?ref=gh&utm_campaign=tuftgauge-webapp) |
+| [BankrollMark](https://github.com/Cenius-ai/bankrollmark-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/bankrollmark-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bankrollmark?ref=gh&utm_campaign=bankrollmark-webapp) |
 | [HollowNeedle](https://github.com/Cenius-ai/hollowneedle-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/hollowneedle-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/hollowneedle?ref=gh&utm_campaign=hollowneedle-webapp) |
 | [InkwellLedger](https://github.com/Cenius-ai/inkwellledger-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/inkwellledger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/inkwellledger?ref=gh&utm_campaign=inkwellledger-webapp) |
 | [YardageEye](https://github.com/Cenius-ai/yardageeye-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/yardageeye-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/yardageeye?ref=gh&utm_campaign=yardageeye-webapp) |
