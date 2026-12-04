@@ -459,10 +459,12 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (133 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (135 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [TuftGauge](https://github.com/Cenius-ai/tuftgauge-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/tuftgauge-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/tuftgauge?ref=gh&utm_campaign=tuftgauge-webapp) |
+| [BankrollMark](https://github.com/Cenius-ai/bankrollmark-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bankrollmark-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bankrollmark?ref=gh&utm_campaign=bankrollmark-webapp) |
 | [HollowNeedle](https://github.com/Cenius-ai/hollowneedle-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/hollowneedle-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/hollowneedle?ref=gh&utm_campaign=hollowneedle-webapp) |
 | [InkwellLedger](https://github.com/Cenius-ai/inkwellledger-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/inkwellledger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/inkwellledger?ref=gh&utm_campaign=inkwellledger-webapp) |
 | [YardageEye](https://github.com/Cenius-ai/yardageeye-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/yardageeye-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/yardageeye?ref=gh&utm_campaign=yardageeye-webapp) |
