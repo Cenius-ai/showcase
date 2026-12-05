@@ -459,10 +459,11 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (135 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (136 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [CrucibleBatch](https://github.com/Cenius-ai/cruciblebatch-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/cruciblebatch-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/cruciblebatch?ref=gh&utm_campaign=cruciblebatch-webapp) |
 | [TuftGauge](https://github.com/Cenius-ai/tuftgauge-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/tuftgauge-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/tuftgauge?ref=gh&utm_campaign=tuftgauge-webapp) |
 | [BankrollMark](https://github.com/Cenius-ai/bankrollmark-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bankrollmark-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bankrollmark?ref=gh&utm_campaign=bankrollmark-webapp) |
 | [HollowNeedle](https://github.com/Cenius-ai/hollowneedle-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/hollowneedle-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/hollowneedle?ref=gh&utm_campaign=hollowneedle-webapp) |
