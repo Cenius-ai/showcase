@@ -207,10 +207,11 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (90 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (91 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Pantrykeep Household Stock Keeper](https://github.com/Cenius-ai/pantrykeep-household-stock-keeper-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/pantrykeep-household-stock-keeper-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pantrykeep-household-stock-keeper?ref=gh&utm_campaign=pantrykeep-household-stock-keeper-fastapi) |
 | [Lingoforge Translation String Workbench](https://github.com/Cenius-ai/lingoforge-translation-string-workbench-flask) | Flask | [GIF](https://github.com/Cenius-ai/lingoforge-translation-string-workbench-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/lingoforge-translation-string-workbench?ref=gh&utm_campaign=lingoforge-translation-string-workbench-flask) |
 | [Runcurves Training Run Comparer](https://github.com/Cenius-ai/runcurves-training-run-comparer-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/runcurves-training-run-comparer-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/runcurves-training-run-comparer?ref=gh&utm_campaign=runcurves-training-run-comparer-webapp) |
 | [Stocklens Warehouse Pick Lists](https://github.com/Cenius-ai/stocklens-warehouse-pick-lists-vite) | Vite | [GIF](https://github.com/Cenius-ai/stocklens-warehouse-pick-lists-vite/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stocklens-warehouse-pick-lists?ref=gh&utm_campaign=stocklens-warehouse-pick-lists-vite) |
@@ -306,10 +307,11 @@ _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
 _Budgeting apps, crypto trackers and money dashboards._
 
-**[Open source finance software →](categories/finance.md)** (22 apps)
+**[Open source finance software →](categories/finance.md)** (23 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Folioview](https://github.com/Cenius-ai/folioview-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/folioview-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/folioview?ref=gh&utm_campaign=folioview-webapp) |
 | [Spendflow Expense Reports](https://github.com/Cenius-ai/spendflow-expense-reports-vite) | Vite | [GIF](https://github.com/Cenius-ai/spendflow-expense-reports-vite/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/spendflow-expense-reports?ref=gh&utm_campaign=spendflow-expense-reports-vite) |
 | [Renewly Subscription Tracker](https://github.com/Cenius-ai/renewly-subscription-tracker-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/renewly-subscription-tracker-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/renewly-subscription-tracker?ref=gh&utm_campaign=renewly-subscription-tracker-fastapi) |
 | [Meridian — Personal Finance Dashboard](https://github.com/Cenius-ai/meridian-personal-finance-dashboard-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/meridian-personal-finance-dashboard-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/meridian-personal-finance-dashboard?ref=gh&utm_campaign=meridian-personal-finance-dashboard-webapp) |
