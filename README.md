@@ -8,10 +8,11 @@ A curated index of complete, Apache-2.0-licensed applications generated on [ceni
 
 _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status pages._
 
-**[Open source business software →](categories/business-tools.md)** (63 apps)
+**[Open source business software →](categories/business-tools.md)** (64 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Rackmap Data Center Inventory](https://github.com/Cenius-ai/rackmap-data-center-inventory-django) | Django | [GIF](https://github.com/Cenius-ai/rackmap-data-center-inventory-django/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rackmap-data-center-inventory?ref=gh&utm_campaign=rackmap-data-center-inventory-django) |
 | [Sendrift Newsletter Campaign Sender](https://github.com/Cenius-ai/sendrift-newsletter-campaign-sender-django) | Django | [GIF](https://github.com/Cenius-ai/sendrift-newsletter-campaign-sender-django/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sendrift-newsletter-campaign-sender?ref=gh&utm_campaign=sendrift-newsletter-campaign-sender-django) |
 | [Yakeword Keyphrase Extractor](https://github.com/Cenius-ai/yakeword-keyphrase-extractor-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/yakeword-keyphrase-extractor-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/yakeword-keyphrase-extractor?ref=gh&utm_campaign=yakeword-keyphrase-extractor-webapp) |
 | [Deskline Requester Ticket Inbox](https://github.com/Cenius-ai/deskline-requester-ticket-inbox-django) | Django | [GIF](https://github.com/Cenius-ai/deskline-requester-ticket-inbox-django/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/deskline-requester-ticket-inbox?ref=gh&utm_campaign=deskline-requester-ticket-inbox-django) |
