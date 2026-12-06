@@ -4,6 +4,7 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [Ostrakon](https://github.com/Cenius-ai/ostrakon-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/ostrakon-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ostrakon?ref=gh&utm_campaign=ostrakon-webapp) |
 | [CaskProof](https://github.com/Cenius-ai/caskproof-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/caskproof-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/caskproof?ref=gh&utm_campaign=caskproof-webapp) |
 | [MoltChart](https://github.com/Cenius-ai/moltchart-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/moltchart-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/moltchart?ref=gh&utm_campaign=moltchart-webapp) |
 | [TackBoard](https://github.com/Cenius-ai/tackboard-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/tackboard-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/tackboard?ref=gh&utm_campaign=tackboard-webapp) |
