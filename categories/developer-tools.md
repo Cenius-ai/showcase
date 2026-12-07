@@ -4,6 +4,7 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [BloomIndex](https://github.com/Cenius-ai/bloomindex-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/bloomindex-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bloomindex?ref=gh&utm_campaign=bloomindex-webapp) |
 | [SundialDial](https://github.com/Cenius-ai/sundialdial-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/sundialdial-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sundialdial?ref=gh&utm_campaign=sundialdial-webapp) |
 | [FellBark](https://github.com/Cenius-ai/fellbark-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/fellbark-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fellbark?ref=gh&utm_campaign=fellbark-webapp) |
 | [HullGauge](https://github.com/Cenius-ai/hullgauge-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/hullgauge-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/hullgauge?ref=gh&utm_campaign=hullgauge-webapp) |
