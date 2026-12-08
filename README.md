@@ -462,10 +462,11 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (147 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (148 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [RotorTally](https://github.com/Cenius-ai/rotortally-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/rotortally-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rotortally?ref=gh&utm_campaign=rotortally-webapp) |
 | [TileBack](https://github.com/Cenius-ai/tileback-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/tileback-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/tileback?ref=gh&utm_campaign=tileback-webapp) |
 | [LutePin](https://github.com/Cenius-ai/lutepin-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/lutepin-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/lutepin?ref=gh&utm_campaign=lutepin-webapp) |
 | [BloomIndex](https://github.com/Cenius-ai/bloomindex-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bloomindex-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bloomindex?ref=gh&utm_campaign=bloomindex-webapp) |
