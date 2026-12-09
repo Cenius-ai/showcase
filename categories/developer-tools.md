@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [PlotTwist](https://github.com/Cenius-ai/plottwist-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/plottwist-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/plottwist?ref=gh&utm_campaign=plottwist-webapp) |
+| [DyePot](https://github.com/Cenius-ai/dyepot-webapp) | plant command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/dyepot-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dyepot?ref=gh&utm_campaign=dyepot-webapp) |
 | [MolarMix](https://github.com/Cenius-ai/molarmix-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/molarmix-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/molarmix?ref=gh&utm_campaign=molarmix-webapp) |
 | [StoneCount](https://github.com/Cenius-ai/stonecount-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/stonecount-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stonecount?ref=gh&utm_campaign=stonecount-webapp) |
 | [RotorTally](https://github.com/Cenius-ai/rotortally-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/rotortally-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rotortally?ref=gh&utm_campaign=rotortally-webapp) |
