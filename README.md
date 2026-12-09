@@ -462,10 +462,12 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (148 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (150 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [MolarMix](https://github.com/Cenius-ai/molarmix-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/molarmix-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/molarmix?ref=gh&utm_campaign=molarmix-webapp) |
+| [StoneCount](https://github.com/Cenius-ai/stonecount-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stonecount-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stonecount?ref=gh&utm_campaign=stonecount-webapp) |
 | [RotorTally](https://github.com/Cenius-ai/rotortally-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/rotortally-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rotortally?ref=gh&utm_campaign=rotortally-webapp) |
 | [TileBack](https://github.com/Cenius-ai/tileback-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/tileback-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/tileback?ref=gh&utm_campaign=tileback-webapp) |
 | [LutePin](https://github.com/Cenius-ai/lutepin-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/lutepin-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/lutepin?ref=gh&utm_campaign=lutepin-webapp) |
