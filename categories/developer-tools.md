@@ -4,6 +4,7 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [FippleFinger](https://github.com/Cenius-ai/fipplefinger-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/fipplefinger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fipplefinger?ref=gh&utm_campaign=fipplefinger-webapp) |
 | [PlotTwist](https://github.com/Cenius-ai/plottwist-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/plottwist-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/plottwist?ref=gh&utm_campaign=plottwist-webapp) |
 | [DyePot](https://github.com/Cenius-ai/dyepot-webapp) | plant command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/dyepot-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dyepot?ref=gh&utm_campaign=dyepot-webapp) |
 | [MolarMix](https://github.com/Cenius-ai/molarmix-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/molarmix-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/molarmix?ref=gh&utm_campaign=molarmix-webapp) |
