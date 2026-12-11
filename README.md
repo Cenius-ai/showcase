@@ -462,10 +462,11 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (152 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (153 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [FippleFinger](https://github.com/Cenius-ai/fipplefinger-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/fipplefinger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fipplefinger?ref=gh&utm_campaign=fipplefinger-webapp) |
 | [PlotTwist](https://github.com/Cenius-ai/plottwist-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/plottwist-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/plottwist?ref=gh&utm_campaign=plottwist-webapp) |
 | [DyePot](https://github.com/Cenius-ai/dyepot-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/dyepot-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dyepot?ref=gh&utm_campaign=dyepot-webapp) |
 | [MolarMix](https://github.com/Cenius-ai/molarmix-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/molarmix-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/molarmix?ref=gh&utm_campaign=molarmix-webapp) |
