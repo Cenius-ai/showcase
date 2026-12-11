@@ -462,10 +462,11 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (154 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (155 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [StomaSort](https://github.com/Cenius-ai/stomasort-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stomasort-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stomasort?ref=gh&utm_campaign=stomasort-webapp) |
 | [GooseGaggle](https://github.com/Cenius-ai/goosegaggle-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/goosegaggle-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/goosegaggle?ref=gh&utm_campaign=goosegaggle-webapp) |
 | [FippleFinger](https://github.com/Cenius-ai/fipplefinger-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/fipplefinger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fipplefinger?ref=gh&utm_campaign=fipplefinger-webapp) |
 | [PlotTwist](https://github.com/Cenius-ai/plottwist-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/plottwist-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/plottwist?ref=gh&utm_campaign=plottwist-webapp) |
