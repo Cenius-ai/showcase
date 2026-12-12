@@ -4,6 +4,7 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [PermitPier](https://github.com/Cenius-ai/permitpier-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/permitpier-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/permitpier?ref=gh&utm_campaign=permitpier-webapp) |
 | [StomaSort](https://github.com/Cenius-ai/stomasort-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/stomasort-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stomasort?ref=gh&utm_campaign=stomasort-webapp) |
 | [GooseGaggle](https://github.com/Cenius-ai/goosegaggle-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/goosegaggle-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/goosegaggle?ref=gh&utm_campaign=goosegaggle-webapp) |
 | [FippleFinger](https://github.com/Cenius-ai/fipplefinger-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/fipplefinger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fipplefinger?ref=gh&utm_campaign=fipplefinger-webapp) |
