@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [KnotTension](https://github.com/Cenius-ai/knottension-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/knottension-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/knottension?ref=gh&utm_campaign=knottension-webapp) |
+| [CocoonWeight](https://github.com/Cenius-ai/cocoonweight-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/cocoonweight-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/cocoonweight?ref=gh&utm_campaign=cocoonweight-webapp) |
 | [StaveGrain](https://github.com/Cenius-ai/stavegrain-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/stavegrain-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stavegrain?ref=gh&utm_campaign=stavegrain-webapp) |
 | [SoleGrip](https://github.com/Cenius-ai/solegrip-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/solegrip-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/solegrip?ref=gh&utm_campaign=solegrip-webapp) |
 | [BellowsCalc](https://github.com/Cenius-ai/bellowscalc-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/bellowscalc-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bellowscalc?ref=gh&utm_campaign=bellowscalc-webapp) |
