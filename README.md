@@ -462,10 +462,12 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (157 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (159 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [StaveGrain](https://github.com/Cenius-ai/stavegrain-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stavegrain-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stavegrain?ref=gh&utm_campaign=stavegrain-webapp) |
+| [SoleGrip](https://github.com/Cenius-ai/solegrip-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/solegrip-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/solegrip?ref=gh&utm_campaign=solegrip-webapp) |
 | [BellowsCalc](https://github.com/Cenius-ai/bellowscalc-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bellowscalc-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bellowscalc?ref=gh&utm_campaign=bellowscalc-webapp) |
 | [PermitPier](https://github.com/Cenius-ai/permitpier-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/permitpier-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/permitpier?ref=gh&utm_campaign=permitpier-webapp) |
 | [StomaSort](https://github.com/Cenius-ai/stomasort-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stomasort-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stomasort?ref=gh&utm_campaign=stomasort-webapp) |
