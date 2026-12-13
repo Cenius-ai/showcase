@@ -462,10 +462,12 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (159 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (161 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [KnotTension](https://github.com/Cenius-ai/knottension-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/knottension-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/knottension?ref=gh&utm_campaign=knottension-webapp) |
+| [CocoonWeight](https://github.com/Cenius-ai/cocoonweight-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/cocoonweight-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/cocoonweight?ref=gh&utm_campaign=cocoonweight-webapp) |
 | [StaveGrain](https://github.com/Cenius-ai/stavegrain-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stavegrain-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stavegrain?ref=gh&utm_campaign=stavegrain-webapp) |
 | [SoleGrip](https://github.com/Cenius-ai/solegrip-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/solegrip-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/solegrip?ref=gh&utm_campaign=solegrip-webapp) |
 | [BellowsCalc](https://github.com/Cenius-ai/bellowscalc-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bellowscalc-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bellowscalc?ref=gh&utm_campaign=bellowscalc-webapp) |
