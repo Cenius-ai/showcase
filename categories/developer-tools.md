@@ -4,6 +4,7 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [Loomgauge](https://github.com/Cenius-ai/loomgauge-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/loomgauge-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/loomgauge?ref=gh&utm_campaign=loomgauge-webapp) |
 | [RatlineLog](https://github.com/Cenius-ai/ratlinelog-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/ratlinelog-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ratlinelog?ref=gh&utm_campaign=ratlinelog-webapp) |
 | [VaneSight](https://github.com/Cenius-ai/vanesight-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/vanesight-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/vanesight?ref=gh&utm_campaign=vanesight-webapp) |
 | [KnotTension](https://github.com/Cenius-ai/knottension-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/knottension-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/knottension?ref=gh&utm_campaign=knottension-webapp) |
