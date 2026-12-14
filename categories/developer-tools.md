@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [RatlineLog](https://github.com/Cenius-ai/ratlinelog-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/ratlinelog-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ratlinelog?ref=gh&utm_campaign=ratlinelog-webapp) |
+| [VaneSight](https://github.com/Cenius-ai/vanesight-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/vanesight-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/vanesight?ref=gh&utm_campaign=vanesight-webapp) |
 | [KnotTension](https://github.com/Cenius-ai/knottension-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/knottension-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/knottension?ref=gh&utm_campaign=knottension-webapp) |
 | [CocoonWeight](https://github.com/Cenius-ai/cocoonweight-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/cocoonweight-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/cocoonweight?ref=gh&utm_campaign=cocoonweight-webapp) |
 | [StaveGrain](https://github.com/Cenius-ai/stavegrain-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/stavegrain-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stavegrain?ref=gh&utm_campaign=stavegrain-webapp) |
