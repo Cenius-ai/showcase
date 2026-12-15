@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [Podstave](https://github.com/Cenius-ai/podstave-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/podstave-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/podstave?ref=gh&utm_campaign=podstave-webapp) |
+| [Goadspark](https://github.com/Cenius-ai/goadspark-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/goadspark-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/goadspark?ref=gh&utm_campaign=goadspark-webapp) |
 | [Rivetspine](https://github.com/Cenius-ai/rivetspine-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/rivetspine-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rivetspine?ref=gh&utm_campaign=rivetspine-webapp) |
 | [Loomgauge](https://github.com/Cenius-ai/loomgauge-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/loomgauge-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/loomgauge?ref=gh&utm_campaign=loomgauge-webapp) |
 | [RatlineLog](https://github.com/Cenius-ai/ratlinelog-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/ratlinelog-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ratlinelog?ref=gh&utm_campaign=ratlinelog-webapp) |
