@@ -4,6 +4,7 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [DowelLoft](https://github.com/Cenius-ai/dowelloft-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/dowelloft-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dowelloft?ref=gh&utm_campaign=dowelloft-webapp) |
 | [Podstave](https://github.com/Cenius-ai/podstave-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/podstave-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/podstave?ref=gh&utm_campaign=podstave-webapp) |
 | [Goadspark](https://github.com/Cenius-ai/goadspark-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/goadspark-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/goadspark?ref=gh&utm_campaign=goadspark-webapp) |
 | [Rivetspine](https://github.com/Cenius-ai/rivetspine-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/rivetspine-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rivetspine?ref=gh&utm_campaign=rivetspine-webapp) |
