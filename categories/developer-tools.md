@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [RaddleRout](https://github.com/Cenius-ai/raddlerout-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/raddlerout-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/raddlerout?ref=gh&utm_campaign=raddlerout-webapp) |
+| [FlumingLog](https://github.com/Cenius-ai/fluminglog-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/fluminglog-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fluminglog?ref=gh&utm_campaign=fluminglog-webapp) |
 | [DowelLoft](https://github.com/Cenius-ai/dowelloft-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/dowelloft-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dowelloft?ref=gh&utm_campaign=dowelloft-webapp) |
 | [Podstave](https://github.com/Cenius-ai/podstave-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/podstave-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/podstave?ref=gh&utm_campaign=podstave-webapp) |
 | [Goadspark](https://github.com/Cenius-ai/goadspark-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/goadspark-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/goadspark?ref=gh&utm_campaign=goadspark-webapp) |
