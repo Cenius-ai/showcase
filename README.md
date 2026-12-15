@@ -462,10 +462,12 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (168 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (170 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [RaddleRout](https://github.com/Cenius-ai/raddlerout-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/raddlerout-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/raddlerout?ref=gh&utm_campaign=raddlerout-webapp) |
+| [FlumingLog](https://github.com/Cenius-ai/fluminglog-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/fluminglog-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fluminglog?ref=gh&utm_campaign=fluminglog-webapp) |
 | [DowelLoft](https://github.com/Cenius-ai/dowelloft-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/dowelloft-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dowelloft?ref=gh&utm_campaign=dowelloft-webapp) |
 | [Podstave](https://github.com/Cenius-ai/podstave-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/podstave-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/podstave?ref=gh&utm_campaign=podstave-webapp) |
 | [Goadspark](https://github.com/Cenius-ai/goadspark-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/goadspark-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/goadspark?ref=gh&utm_campaign=goadspark-webapp) |
