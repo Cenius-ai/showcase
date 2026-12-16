@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [ScleraSplit](https://github.com/Cenius-ai/sclerasplit-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/sclerasplit-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sclerasplit?ref=gh&utm_campaign=sclerasplit-webapp) |
+| [FathomFleet](https://github.com/Cenius-ai/fathomfleet-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/fathomfleet-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fathomfleet?ref=gh&utm_campaign=fathomfleet-webapp) |
 | [RidgelineCrop](https://github.com/Cenius-ai/ridgelinecrop-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/ridgelinecrop-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ridgelinecrop?ref=gh&utm_campaign=ridgelinecrop-webapp) |
 | [RaddleRout](https://github.com/Cenius-ai/raddlerout-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/raddlerout-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/raddlerout?ref=gh&utm_campaign=raddlerout-webapp) |
 | [FlumingLog](https://github.com/Cenius-ai/fluminglog-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/fluminglog-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fluminglog?ref=gh&utm_campaign=fluminglog-webapp) |
