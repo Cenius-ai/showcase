@@ -462,10 +462,11 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (170 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (171 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [RidgelineCrop](https://github.com/Cenius-ai/ridgelinecrop-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/ridgelinecrop-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ridgelinecrop?ref=gh&utm_campaign=ridgelinecrop-webapp) |
 | [RaddleRout](https://github.com/Cenius-ai/raddlerout-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/raddlerout-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/raddlerout?ref=gh&utm_campaign=raddlerout-webapp) |
 | [FlumingLog](https://github.com/Cenius-ai/fluminglog-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/fluminglog-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fluminglog?ref=gh&utm_campaign=fluminglog-webapp) |
 | [DowelLoft](https://github.com/Cenius-ai/dowelloft-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/dowelloft-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dowelloft?ref=gh&utm_campaign=dowelloft-webapp) |
