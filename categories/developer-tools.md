@@ -4,6 +4,8 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [Mossband](https://github.com/Cenius-ai/mossband-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/mossband-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/mossband?ref=gh&utm_campaign=mossband-webapp) |
+| [Quillmargin](https://github.com/Cenius-ai/quillmargin-webapp) | recipe command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/quillmargin-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/quillmargin?ref=gh&utm_campaign=quillmargin-webapp) |
 | [ScleraSplit](https://github.com/Cenius-ai/sclerasplit-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/sclerasplit-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sclerasplit?ref=gh&utm_campaign=sclerasplit-webapp) |
 | [FathomFleet](https://github.com/Cenius-ai/fathomfleet-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/fathomfleet-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fathomfleet?ref=gh&utm_campaign=fathomfleet-webapp) |
 | [RidgelineCrop](https://github.com/Cenius-ai/ridgelinecrop-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/ridgelinecrop-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ridgelinecrop?ref=gh&utm_campaign=ridgelinecrop-webapp) |
