@@ -4,6 +4,7 @@ API gateways, snippet managers, CLIs and backend building blocks. Every app belo
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [TerraCotta](https://github.com/Cenius-ai/terracotta-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/terracotta-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/terracotta?ref=gh&utm_campaign=terracotta-webapp) |
 | [Mossband](https://github.com/Cenius-ai/mossband-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/mossband-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/mossband?ref=gh&utm_campaign=mossband-webapp) |
 | [Quillmargin](https://github.com/Cenius-ai/quillmargin-webapp) | recipe command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/quillmargin-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/quillmargin?ref=gh&utm_campaign=quillmargin-webapp) |
 | [ScleraSplit](https://github.com/Cenius-ai/sclerasplit-webapp) | command-line tool | Full-stack app | [GIF](https://github.com/Cenius-ai/sclerasplit-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sclerasplit?ref=gh&utm_campaign=sclerasplit-webapp) |
