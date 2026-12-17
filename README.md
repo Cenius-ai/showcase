@@ -462,10 +462,12 @@ _Multiplayer games, puzzles and interactive experiences._
 
 _API gateways, snippet managers, CLIs, services and backend building blocks._
 
-**[Open source developer tools →](categories/developer-tools.md)** (173 apps)
+**[Open source developer tools →](categories/developer-tools.md)** (175 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Mossband](https://github.com/Cenius-ai/mossband-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/mossband-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/mossband?ref=gh&utm_campaign=mossband-webapp) |
+| [Quillmargin](https://github.com/Cenius-ai/quillmargin-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/quillmargin-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/quillmargin?ref=gh&utm_campaign=quillmargin-webapp) |
 | [ScleraSplit](https://github.com/Cenius-ai/sclerasplit-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/sclerasplit-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sclerasplit?ref=gh&utm_campaign=sclerasplit-webapp) |
 | [FathomFleet](https://github.com/Cenius-ai/fathomfleet-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/fathomfleet-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/fathomfleet?ref=gh&utm_campaign=fathomfleet-webapp) |
 | [RidgelineCrop](https://github.com/Cenius-ai/ridgelinecrop-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/ridgelinecrop-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ridgelinecrop?ref=gh&utm_campaign=ridgelinecrop-webapp) |
