@@ -123,10 +123,11 @@ _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
 _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
-**[Open source productivity apps →](categories/productivity.md)** (76 apps)
+**[Open source productivity apps →](categories/productivity.md)** (77 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Glazewright Cone Chart](https://github.com/Cenius-ai/glazewright-cone-chart-vite) | Vite | [GIF](https://github.com/Cenius-ai/glazewright-cone-chart-vite/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/glazewright-cone-chart?ref=gh&utm_campaign=glazewright-cone-chart-vite) |
 | [Applytrack Job Hunt Tracker](https://github.com/Cenius-ai/applytrack-job-hunt-tracker-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/applytrack-job-hunt-tracker-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/applytrack-job-hunt-tracker?ref=gh&utm_campaign=applytrack-job-hunt-tracker-nodejs) |
 | [Metashelf Data Catalog](https://github.com/Cenius-ai/metashelf-data-catalog-vlang) | V | [GIF](https://github.com/Cenius-ai/metashelf-data-catalog-vlang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/metashelf-data-catalog?ref=gh&utm_campaign=metashelf-data-catalog-vlang) |
 | [Lineagemap Model Docs](https://github.com/Cenius-ai/lineagemap-model-docs-vlang) | V | [GIF](https://github.com/Cenius-ai/lineagemap-model-docs-vlang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/lineagemap-model-docs?ref=gh&utm_campaign=lineagemap-model-docs-vlang) |
