@@ -4,6 +4,7 @@ Self-hostable CRMs, helpdesks, invoicing, inventory and other business tools —
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [Harp Hire Rental Desk](https://github.com/Cenius-ai/harp-hire-rental-desk-webapp) | admin panel | Full-stack app | [GIF](https://github.com/Cenius-ai/harp-hire-rental-desk-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/harp-hire-rental-desk?ref=gh&utm_campaign=harp-hire-rental-desk-webapp) |
 | [Donorbase Nonprofit CRM](https://github.com/Cenius-ai/donorbase-nonprofit-crm-spring-boot) | CRM system | Spring Boot | [GIF](https://github.com/Cenius-ai/donorbase-nonprofit-crm-spring-boot/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/donorbase-nonprofit-crm?ref=gh&utm_campaign=donorbase-nonprofit-crm-spring-boot) |
 | [Rsvpkit Event Guest List](https://github.com/Cenius-ai/rsvpkit-event-guest-list-php) | CRM system | PHP | [GIF](https://github.com/Cenius-ai/rsvpkit-event-guest-list-php/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rsvpkit-event-guest-list?ref=gh&utm_campaign=rsvpkit-event-guest-list-php) |
 | [Rackmap Data Center Inventory](https://github.com/Cenius-ai/rackmap-data-center-inventory-django) | admin panel | Django | [GIF](https://github.com/Cenius-ai/rackmap-data-center-inventory-django/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rackmap-data-center-inventory?ref=gh&utm_campaign=rackmap-data-center-inventory-django) |
