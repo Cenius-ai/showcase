@@ -84,10 +84,11 @@ _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status 
 
 _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
-**[Open source e-commerce platforms →](categories/ecommerce.md)** (34 apps)
+**[Open source e-commerce platforms →](categories/ecommerce.md)** (35 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Sewing Bee Pattern Swap](https://github.com/Cenius-ai/sewing-bee-pattern-swap-spring-boot) | Spring Boot | [GIF](https://github.com/Cenius-ai/sewing-bee-pattern-swap-spring-boot/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sewing-bee-pattern-swap?ref=gh&utm_campaign=sewing-bee-pattern-swap-spring-boot) |
 | [Stagehand](https://github.com/Cenius-ai/stagehand-phoenix) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/stagehand-phoenix/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stagehand?ref=gh&utm_campaign=stagehand-phoenix) |
 | [Zonebuddy Meeting Time Planner](https://github.com/Cenius-ai/zonebuddy-meeting-time-planner-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/zonebuddy-meeting-time-planner-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/zonebuddy-meeting-time-planner?ref=gh&utm_campaign=zonebuddy-meeting-time-planner-nodejs) |
 | [Allotment Water Rota Planner](https://github.com/Cenius-ai/allotment-water-rota-planner-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/allotment-water-rota-planner-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/allotment-water-rota-planner?ref=gh&utm_campaign=allotment-water-rota-planner-nodejs) |
@@ -215,10 +216,11 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (99 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (100 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Letterpress Print Shop Orders](https://github.com/Cenius-ai/letterpress-print-shop-orders-golang) | Go | [GIF](https://github.com/Cenius-ai/letterpress-print-shop-orders-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/letterpress-print-shop-orders?ref=gh&utm_campaign=letterpress-print-shop-orders-golang) |
 | [Chargelog EV Trip Logbook — Phoenix LiveView EV Logbook](https://github.com/Cenius-ai/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook?ref=gh&utm_campaign=chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook) |
 | [Pactboard Contract Test Broker](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala) | Scala | [GIF](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pactboard-contract-test-broker?ref=gh&utm_campaign=pactboard-contract-test-broker-scala) |
 | [Ferrylane](https://github.com/Cenius-ai/ferrylane-phoenix) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/ferrylane-phoenix/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ferrylane?ref=gh&utm_campaign=ferrylane-phoenix) |
@@ -355,10 +357,11 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
-**[Open source CMS and media apps →](categories/content-media.md)** (59 apps)
+**[Open source CMS and media apps →](categories/content-media.md)** (60 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Dyehouse](https://github.com/Cenius-ai/dyehouse-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/dyehouse-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dyehouse?ref=gh&utm_campaign=dyehouse-fastapi) |
 | [Inkwell Dev Blog Theme](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro) | Astro | [GIF](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/inkwell-dev-blog-theme?ref=gh&utm_campaign=inkwell-dev-blog-theme-astro) |
 | [Quillpath Product Docs Portal](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro) | Astro | [GIF](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/quillpath-product-docs-portal?ref=gh&utm_campaign=quillpath-product-docs-portal-astro) |
 | [Bytejournal Developer Writing Community](https://github.com/Cenius-ai/bytejournal-developer-writing-community-rails) | Ruby on Rails | [GIF](https://github.com/Cenius-ai/bytejournal-developer-writing-community-rails/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bytejournal-developer-writing-community?ref=gh&utm_campaign=bytejournal-developer-writing-community-rails) |
