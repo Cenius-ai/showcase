@@ -83,10 +83,11 @@ _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status 
 
 _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
-**[Open source e-commerce platforms →](categories/ecommerce.md)** (33 apps)
+**[Open source e-commerce platforms →](categories/ecommerce.md)** (34 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Stagehand](https://github.com/Cenius-ai/stagehand-phoenix) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/stagehand-phoenix/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stagehand?ref=gh&utm_campaign=stagehand-phoenix) |
 | [Zonebuddy Meeting Time Planner](https://github.com/Cenius-ai/zonebuddy-meeting-time-planner-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/zonebuddy-meeting-time-planner-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/zonebuddy-meeting-time-planner?ref=gh&utm_campaign=zonebuddy-meeting-time-planner-nodejs) |
 | [Allotment Water Rota Planner](https://github.com/Cenius-ai/allotment-water-rota-planner-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/allotment-water-rota-planner-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/allotment-water-rota-planner?ref=gh&utm_campaign=allotment-water-rota-planner-nodejs) |
 | [Ferry Timetable Notice Board](https://github.com/Cenius-ai/ferry-timetable-notice-board-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/ferry-timetable-notice-board-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ferry-timetable-notice-board?ref=gh&utm_campaign=ferry-timetable-notice-board-nodejs) |
@@ -212,10 +213,11 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (95 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (96 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Heartbeat Sentinel Cron Monitor](https://github.com/Cenius-ai/heartbeat-sentinel-cron-monitor-golang) | Go | [GIF](https://github.com/Cenius-ai/heartbeat-sentinel-cron-monitor-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/heartbeat-sentinel-cron-monitor?ref=gh&utm_campaign=heartbeat-sentinel-cron-monitor-golang) |
 | [Driftwatch Config Drift Auditor](https://github.com/Cenius-ai/driftwatch-config-drift-auditor-kotlin) | Kotlin/Ktor | [GIF](https://github.com/Cenius-ai/driftwatch-config-drift-auditor-kotlin/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/driftwatch-config-drift-auditor?ref=gh&utm_campaign=driftwatch-config-drift-auditor-kotlin) |
 | [Sheepdog Trial Run Sheet](https://github.com/Cenius-ai/sheepdog-trial-run-sheet-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/sheepdog-trial-run-sheet-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sheepdog-trial-run-sheet?ref=gh&utm_campaign=sheepdog-trial-run-sheet-webapp) |
 | [Glassblowing Studio Kiln Rota](https://github.com/Cenius-ai/glassblowing-studio-kiln-rota-flask) | Flask | [GIF](https://github.com/Cenius-ai/glassblowing-studio-kiln-rota-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/glassblowing-studio-kiln-rota?ref=gh&utm_campaign=glassblowing-studio-kiln-rota-flask) |
@@ -442,10 +444,11 @@ _Social feeds, forums, chat and community platforms._
 
 _Learning platforms, flashcards and knowledge tools._
 
-**[Open source learning platforms →](categories/education.md)** (9 apps)
+**[Open source learning platforms →](categories/education.md)** (10 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Constella](https://github.com/Cenius-ai/constella-python) | Python | [GIF](https://github.com/Cenius-ai/constella-python/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/constella?ref=gh&utm_campaign=constella-python) |
 | [Slate](https://github.com/Cenius-ai/slate-astro-2) | Astro | [GIF](https://github.com/Cenius-ai/slate-astro-2/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/slate-3?ref=gh&utm_campaign=slate-astro-2) |
 | [Ridge Language Flashcards](https://github.com/Cenius-ai/ridge-language-flashcards-golang) | Go | [GIF](https://github.com/Cenius-ai/ridge-language-flashcards-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ridge-language-flashcards?ref=gh&utm_campaign=ridge-language-flashcards-golang) |
 | [Ridge — Spaced Repetition Flashcards](https://github.com/Cenius-ai/ridge-spaced-repetition-flashcards-golang) | Go | [GIF](https://github.com/Cenius-ai/ridge-spaced-repetition-flashcards-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ridge-spaced-repetition-flashcards?ref=gh&utm_campaign=ridge-spaced-repetition-flashcards-golang) |
