@@ -213,10 +213,12 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (96 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (98 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Pactboard Contract Test Broker](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala) | Scala | [GIF](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pactboard-contract-test-broker?ref=gh&utm_campaign=pactboard-contract-test-broker-scala) |
+| [Ferrylane](https://github.com/Cenius-ai/ferrylane-phoenix) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/ferrylane-phoenix/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ferrylane?ref=gh&utm_campaign=ferrylane-phoenix) |
 | [Heartbeat Sentinel Cron Monitor](https://github.com/Cenius-ai/heartbeat-sentinel-cron-monitor-golang) | Go | [GIF](https://github.com/Cenius-ai/heartbeat-sentinel-cron-monitor-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/heartbeat-sentinel-cron-monitor?ref=gh&utm_campaign=heartbeat-sentinel-cron-monitor-golang) |
 | [Driftwatch Config Drift Auditor](https://github.com/Cenius-ai/driftwatch-config-drift-auditor-kotlin) | Kotlin/Ktor | [GIF](https://github.com/Cenius-ai/driftwatch-config-drift-auditor-kotlin/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/driftwatch-config-drift-auditor?ref=gh&utm_campaign=driftwatch-config-drift-auditor-kotlin) |
 | [Sheepdog Trial Run Sheet](https://github.com/Cenius-ai/sheepdog-trial-run-sheet-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/sheepdog-trial-run-sheet-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sheepdog-trial-run-sheet?ref=gh&utm_campaign=sheepdog-trial-run-sheet-webapp) |
@@ -350,10 +352,11 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
-**[Open source CMS and media apps →](categories/content-media.md)** (58 apps)
+**[Open source CMS and media apps →](categories/content-media.md)** (59 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Inkwell Dev Blog Theme](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro) | Astro | [GIF](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/inkwell-dev-blog-theme?ref=gh&utm_campaign=inkwell-dev-blog-theme-astro) |
 | [Quillpath Product Docs Portal](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro) | Astro | [GIF](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/quillpath-product-docs-portal?ref=gh&utm_campaign=quillpath-product-docs-portal-astro) |
 | [Bytejournal Developer Writing Community](https://github.com/Cenius-ai/bytejournal-developer-writing-community-rails) | Ruby on Rails | [GIF](https://github.com/Cenius-ai/bytejournal-developer-writing-community-rails/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bytejournal-developer-writing-community?ref=gh&utm_campaign=bytejournal-developer-writing-community-rails) |
 | [Narrowcast Audiobook Library Shelf](https://github.com/Cenius-ai/narrowcast-audiobook-library-shelf-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/narrowcast-audiobook-library-shelf-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/narrowcast-audiobook-library-shelf?ref=gh&utm_campaign=narrowcast-audiobook-library-shelf-fastapi) |
