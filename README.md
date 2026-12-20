@@ -216,10 +216,12 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (100 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (102 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Retainr Cohort Explorer](https://github.com/Cenius-ai/retainr-cohort-explorer-julia) | Julia | [GIF](https://github.com/Cenius-ai/retainr-cohort-explorer-julia/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/retainr-cohort-explorer?ref=gh&utm_campaign=retainr-cohort-explorer-julia) |
+| [Sinkhole Ad Block Query Log](https://github.com/Cenius-ai/sinkhole-ad-block-query-log-golang) | Go | [GIF](https://github.com/Cenius-ai/sinkhole-ad-block-query-log-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sinkhole-ad-block-query-log?ref=gh&utm_campaign=sinkhole-ad-block-query-log-golang) |
 | [Letterpress Print Shop Orders](https://github.com/Cenius-ai/letterpress-print-shop-orders-golang) | Go | [GIF](https://github.com/Cenius-ai/letterpress-print-shop-orders-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/letterpress-print-shop-orders?ref=gh&utm_campaign=letterpress-print-shop-orders-golang) |
 | [Chargelog EV Trip Logbook — Phoenix LiveView EV Logbook](https://github.com/Cenius-ai/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook?ref=gh&utm_campaign=chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook) |
 | [Pactboard Contract Test Broker](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala) | Scala | [GIF](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pactboard-contract-test-broker?ref=gh&utm_campaign=pactboard-contract-test-broker-scala) |
@@ -453,10 +455,11 @@ _Social feeds, forums, chat and community platforms._
 
 _Learning platforms, flashcards and knowledge tools._
 
-**[Open source learning platforms →](categories/education.md)** (10 apps)
+**[Open source learning platforms →](categories/education.md)** (11 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Knotbook](https://github.com/Cenius-ai/knotbook-python) | Python | [GIF](https://github.com/Cenius-ai/knotbook-python/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/knotbook?ref=gh&utm_campaign=knotbook-python) |
 | [Constella](https://github.com/Cenius-ai/constella-python) | Python | [GIF](https://github.com/Cenius-ai/constella-python/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/constella?ref=gh&utm_campaign=constella-python) |
 | [Slate](https://github.com/Cenius-ai/slate-astro-2) | Astro | [GIF](https://github.com/Cenius-ai/slate-astro-2/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/slate-3?ref=gh&utm_campaign=slate-astro-2) |
 | [Ridge Language Flashcards](https://github.com/Cenius-ai/ridge-language-flashcards-golang) | Go | [GIF](https://github.com/Cenius-ai/ridge-language-flashcards-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ridge-language-flashcards?ref=gh&utm_campaign=ridge-language-flashcards-golang) |
