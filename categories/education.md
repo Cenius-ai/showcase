@@ -4,6 +4,7 @@ LMSs, flashcards and study tools — self-hostable education software. Every app
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [Knotbook](https://github.com/Cenius-ai/knotbook-python) | book learning platform | Python | [GIF](https://github.com/Cenius-ai/knotbook-python/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/knotbook?ref=gh&utm_campaign=knotbook-python) |
 | [Constella](https://github.com/Cenius-ai/constella-python) | learning platform | Python | [GIF](https://github.com/Cenius-ai/constella-python/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/constella?ref=gh&utm_campaign=constella-python) |
 | [Slate](https://github.com/Cenius-ai/slate-astro-2) | pet learning platform | Astro | [GIF](https://github.com/Cenius-ai/slate-astro-2/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/slate-3?ref=gh&utm_campaign=slate-astro-2) |
 | [Ridge Language Flashcards](https://github.com/Cenius-ai/ridge-language-flashcards-golang) | pet learning platform | Go | [GIF](https://github.com/Cenius-ai/ridge-language-flashcards-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ridge-language-flashcards?ref=gh&utm_campaign=ridge-language-flashcards-golang) |
