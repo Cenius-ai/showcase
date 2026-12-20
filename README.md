@@ -8,10 +8,11 @@ A curated index of complete, Apache-2.0-licensed applications generated on [ceni
 
 _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status pages._
 
-**[Open source business software →](categories/business-tools.md)** (65 apps)
+**[Open source business software →](categories/business-tools.md)** (66 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Donorbase Nonprofit CRM](https://github.com/Cenius-ai/donorbase-nonprofit-crm-spring-boot) | Spring Boot | [GIF](https://github.com/Cenius-ai/donorbase-nonprofit-crm-spring-boot/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/donorbase-nonprofit-crm?ref=gh&utm_campaign=donorbase-nonprofit-crm-spring-boot) |
 | [Rsvpkit Event Guest List](https://github.com/Cenius-ai/rsvpkit-event-guest-list-php) | PHP | [GIF](https://github.com/Cenius-ai/rsvpkit-event-guest-list-php/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rsvpkit-event-guest-list?ref=gh&utm_campaign=rsvpkit-event-guest-list-php) |
 | [Rackmap Data Center Inventory](https://github.com/Cenius-ai/rackmap-data-center-inventory-django) | Django | [GIF](https://github.com/Cenius-ai/rackmap-data-center-inventory-django/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rackmap-data-center-inventory?ref=gh&utm_campaign=rackmap-data-center-inventory-django) |
 | [Sendrift Newsletter Campaign Sender](https://github.com/Cenius-ai/sendrift-newsletter-campaign-sender-django) | Django | [GIF](https://github.com/Cenius-ai/sendrift-newsletter-campaign-sender-django/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sendrift-newsletter-campaign-sender?ref=gh&utm_campaign=sendrift-newsletter-campaign-sender-django) |
@@ -211,10 +212,11 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (94 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (95 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Driftwatch Config Drift Auditor](https://github.com/Cenius-ai/driftwatch-config-drift-auditor-kotlin) | Kotlin/Ktor | [GIF](https://github.com/Cenius-ai/driftwatch-config-drift-auditor-kotlin/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/driftwatch-config-drift-auditor?ref=gh&utm_campaign=driftwatch-config-drift-auditor-kotlin) |
 | [Sheepdog Trial Run Sheet](https://github.com/Cenius-ai/sheepdog-trial-run-sheet-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/sheepdog-trial-run-sheet-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sheepdog-trial-run-sheet?ref=gh&utm_campaign=sheepdog-trial-run-sheet-webapp) |
 | [Glassblowing Studio Kiln Rota](https://github.com/Cenius-ai/glassblowing-studio-kiln-rota-flask) | Flask | [GIF](https://github.com/Cenius-ai/glassblowing-studio-kiln-rota-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/glassblowing-studio-kiln-rota?ref=gh&utm_campaign=glassblowing-studio-kiln-rota-flask) |
 | [Logsift Structured Log Explorer](https://github.com/Cenius-ai/logsift-structured-log-explorer-golang) | Go | [GIF](https://github.com/Cenius-ai/logsift-structured-log-explorer-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/logsift-structured-log-explorer?ref=gh&utm_campaign=logsift-structured-log-explorer-golang) |
@@ -346,10 +348,11 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
-**[Open source CMS and media apps →](categories/content-media.md)** (57 apps)
+**[Open source CMS and media apps →](categories/content-media.md)** (58 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Quillpath Product Docs Portal](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro) | Astro | [GIF](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/quillpath-product-docs-portal?ref=gh&utm_campaign=quillpath-product-docs-portal-astro) |
 | [Bytejournal Developer Writing Community](https://github.com/Cenius-ai/bytejournal-developer-writing-community-rails) | Ruby on Rails | [GIF](https://github.com/Cenius-ai/bytejournal-developer-writing-community-rails/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bytejournal-developer-writing-community?ref=gh&utm_campaign=bytejournal-developer-writing-community-rails) |
 | [Narrowcast Audiobook Library Shelf](https://github.com/Cenius-ai/narrowcast-audiobook-library-shelf-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/narrowcast-audiobook-library-shelf-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/narrowcast-audiobook-library-shelf?ref=gh&utm_campaign=narrowcast-audiobook-library-shelf-fastapi) |
 | [Beanbrew Coffee Journal](https://github.com/Cenius-ai/beanbrew-coffee-journal-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/beanbrew-coffee-journal-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/beanbrew-coffee-journal?ref=gh&utm_campaign=beanbrew-coffee-journal-nodejs) |
