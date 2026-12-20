@@ -8,10 +8,11 @@ A curated index of complete, Apache-2.0-licensed applications generated on [ceni
 
 _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status pages._
 
-**[Open source business software →](categories/business-tools.md)** (66 apps)
+**[Open source business software →](categories/business-tools.md)** (67 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Harp Hire Rental Desk](https://github.com/Cenius-ai/harp-hire-rental-desk-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/harp-hire-rental-desk-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/harp-hire-rental-desk?ref=gh&utm_campaign=harp-hire-rental-desk-webapp) |
 | [Donorbase Nonprofit CRM](https://github.com/Cenius-ai/donorbase-nonprofit-crm-spring-boot) | Spring Boot | [GIF](https://github.com/Cenius-ai/donorbase-nonprofit-crm-spring-boot/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/donorbase-nonprofit-crm?ref=gh&utm_campaign=donorbase-nonprofit-crm-spring-boot) |
 | [Rsvpkit Event Guest List](https://github.com/Cenius-ai/rsvpkit-event-guest-list-php) | PHP | [GIF](https://github.com/Cenius-ai/rsvpkit-event-guest-list-php/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rsvpkit-event-guest-list?ref=gh&utm_campaign=rsvpkit-event-guest-list-php) |
 | [Rackmap Data Center Inventory](https://github.com/Cenius-ai/rackmap-data-center-inventory-django) | Django | [GIF](https://github.com/Cenius-ai/rackmap-data-center-inventory-django/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rackmap-data-center-inventory?ref=gh&utm_campaign=rackmap-data-center-inventory-django) |
@@ -126,10 +127,11 @@ _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
 _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
-**[Open source productivity apps →](categories/productivity.md)** (78 apps)
+**[Open source productivity apps →](categories/productivity.md)** (79 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Sundial Makers Handbook](https://github.com/Cenius-ai/sundial-makers-handbook-python) | Python | [GIF](https://github.com/Cenius-ai/sundial-makers-handbook-python/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sundial-makers-handbook?ref=gh&utm_campaign=sundial-makers-handbook-python) |
 | [Shelfwiki Team Knowledge Books](https://github.com/Cenius-ai/shelfwiki-team-knowledge-books-vlang) | V | [GIF](https://github.com/Cenius-ai/shelfwiki-team-knowledge-books-vlang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/shelfwiki-team-knowledge-books?ref=gh&utm_campaign=shelfwiki-team-knowledge-books-vlang) |
 | [Glazewright Cone Chart](https://github.com/Cenius-ai/glazewright-cone-chart-vite) | Vite | [GIF](https://github.com/Cenius-ai/glazewright-cone-chart-vite/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/glazewright-cone-chart?ref=gh&utm_campaign=glazewright-cone-chart-vite) |
 | [Applytrack Job Hunt Tracker](https://github.com/Cenius-ai/applytrack-job-hunt-tracker-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/applytrack-job-hunt-tracker-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/applytrack-job-hunt-tracker?ref=gh&utm_campaign=applytrack-job-hunt-tracker-nodejs) |
@@ -213,10 +215,11 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (98 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (99 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Chargelog EV Trip Logbook — Phoenix LiveView EV Logbook](https://github.com/Cenius-ai/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook?ref=gh&utm_campaign=chargelog-ev-trip-logbook-phoenix-liveview-ev-logbook) |
 | [Pactboard Contract Test Broker](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala) | Scala | [GIF](https://github.com/Cenius-ai/pactboard-contract-test-broker-scala/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pactboard-contract-test-broker?ref=gh&utm_campaign=pactboard-contract-test-broker-scala) |
 | [Ferrylane](https://github.com/Cenius-ai/ferrylane-phoenix) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/ferrylane-phoenix/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ferrylane?ref=gh&utm_campaign=ferrylane-phoenix) |
 | [Heartbeat Sentinel Cron Monitor](https://github.com/Cenius-ai/heartbeat-sentinel-cron-monitor-golang) | Go | [GIF](https://github.com/Cenius-ai/heartbeat-sentinel-cron-monitor-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/heartbeat-sentinel-cron-monitor?ref=gh&utm_campaign=heartbeat-sentinel-cron-monitor-golang) |
