@@ -123,10 +123,11 @@ _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
 _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
-**[Open source productivity apps →](categories/productivity.md)** (77 apps)
+**[Open source productivity apps →](categories/productivity.md)** (78 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Shelfwiki Team Knowledge Books](https://github.com/Cenius-ai/shelfwiki-team-knowledge-books-vlang) | V | [GIF](https://github.com/Cenius-ai/shelfwiki-team-knowledge-books-vlang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/shelfwiki-team-knowledge-books?ref=gh&utm_campaign=shelfwiki-team-knowledge-books-vlang) |
 | [Glazewright Cone Chart](https://github.com/Cenius-ai/glazewright-cone-chart-vite) | Vite | [GIF](https://github.com/Cenius-ai/glazewright-cone-chart-vite/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/glazewright-cone-chart?ref=gh&utm_campaign=glazewright-cone-chart-vite) |
 | [Applytrack Job Hunt Tracker](https://github.com/Cenius-ai/applytrack-job-hunt-tracker-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/applytrack-job-hunt-tracker-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/applytrack-job-hunt-tracker?ref=gh&utm_campaign=applytrack-job-hunt-tracker-nodejs) |
 | [Metashelf Data Catalog](https://github.com/Cenius-ai/metashelf-data-catalog-vlang) | V | [GIF](https://github.com/Cenius-ai/metashelf-data-catalog-vlang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/metashelf-data-catalog?ref=gh&utm_campaign=metashelf-data-catalog-vlang) |
@@ -209,10 +210,12 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (91 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (93 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Glassblowing Studio Kiln Rota](https://github.com/Cenius-ai/glassblowing-studio-kiln-rota-flask) | Flask | [GIF](https://github.com/Cenius-ai/glassblowing-studio-kiln-rota-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/glassblowing-studio-kiln-rota?ref=gh&utm_campaign=glassblowing-studio-kiln-rota-flask) |
+| [Logsift Structured Log Explorer](https://github.com/Cenius-ai/logsift-structured-log-explorer-golang) | Go | [GIF](https://github.com/Cenius-ai/logsift-structured-log-explorer-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/logsift-structured-log-explorer?ref=gh&utm_campaign=logsift-structured-log-explorer-golang) |
 | [Pantrykeep Household Stock Keeper](https://github.com/Cenius-ai/pantrykeep-household-stock-keeper-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/pantrykeep-household-stock-keeper-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pantrykeep-household-stock-keeper?ref=gh&utm_campaign=pantrykeep-household-stock-keeper-fastapi) |
 | [Lingoforge Translation String Workbench](https://github.com/Cenius-ai/lingoforge-translation-string-workbench-flask) | Flask | [GIF](https://github.com/Cenius-ai/lingoforge-translation-string-workbench-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/lingoforge-translation-string-workbench?ref=gh&utm_campaign=lingoforge-translation-string-workbench-flask) |
 | [Runcurves Training Run Comparer](https://github.com/Cenius-ai/runcurves-training-run-comparer-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/runcurves-training-run-comparer-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/runcurves-training-run-comparer?ref=gh&utm_campaign=runcurves-training-run-comparer-webapp) |
