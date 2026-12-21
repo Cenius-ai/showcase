@@ -221,10 +221,13 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (112 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (115 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Accessmeter Web Log Analyzer](https://github.com/Cenius-ai/accessmeter-web-log-analyzer-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/accessmeter-web-log-analyzer-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/accessmeter-web-log-analyzer?ref=gh&utm_campaign=accessmeter-web-log-analyzer-webapp) |
+| [Deploydash DORA Metrics](https://github.com/Cenius-ai/deploydash-dora-metrics-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/deploydash-dora-metrics-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/deploydash-dora-metrics?ref=gh&utm_campaign=deploydash-dora-metrics-webapp) |
+| [Topicscope Kafka Partition Explorer](https://github.com/Cenius-ai/topicscope-kafka-partition-explorer-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/topicscope-kafka-partition-explorer-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/topicscope-kafka-partition-explorer?ref=gh&utm_campaign=topicscope-kafka-partition-explorer-webapp) |
 | [Focusbloom Deep Work Ledger](https://github.com/Cenius-ai/focusbloom-deep-work-ledger-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/focusbloom-deep-work-ledger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/focusbloom-deep-work-ledger?ref=gh&utm_campaign=focusbloom-deep-work-ledger-webapp) |
 | [Clockmaker Repair Bench](https://github.com/Cenius-ai/clockmaker-repair-bench-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/clockmaker-repair-bench-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/clockmaker-repair-bench?ref=gh&utm_campaign=clockmaker-repair-bench-webapp) |
 | [Backupbeacon Backup Monitor](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/backupbeacon-backup-monitor?ref=gh&utm_campaign=backupbeacon-backup-monitor-webapp) |
