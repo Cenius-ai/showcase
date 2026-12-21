@@ -218,10 +218,12 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (108 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (110 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Backupbeacon Backup Monitor](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/backupbeacon-backup-monitor?ref=gh&utm_campaign=backupbeacon-backup-monitor-webapp) |
+| [Seed Swap Ledger](https://github.com/Cenius-ai/seed-swap-ledger-flask) | Flask | [GIF](https://github.com/Cenius-ai/seed-swap-ledger-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/seed-swap-ledger?ref=gh&utm_campaign=seed-swap-ledger-flask) |
 | [Stained Glass Restoration Desk](https://github.com/Cenius-ai/stained-glass-restoration-desk-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stained-glass-restoration-desk-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stained-glass-restoration-desk?ref=gh&utm_campaign=stained-glass-restoration-desk-webapp) |
 | [Hop Garden Picking Ledger](https://github.com/Cenius-ai/hop-garden-picking-ledger-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/hop-garden-picking-ledger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/hop-garden-picking-ledger?ref=gh&utm_campaign=hop-garden-picking-ledger-webapp) |
 | [Diskwatch SMART Health Monitor](https://github.com/Cenius-ai/diskwatch-smart-health-monitor-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/diskwatch-smart-health-monitor-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/diskwatch-smart-health-monitor?ref=gh&utm_campaign=diskwatch-smart-health-monitor-webapp) |
@@ -367,10 +369,11 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
-**[Open source CMS and media apps →](categories/content-media.md)** (61 apps)
+**[Open source CMS and media apps →](categories/content-media.md)** (62 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Changeloom Release Notes Hub](https://github.com/Cenius-ai/changeloom-release-notes-hub-astro) | Astro | [GIF](https://github.com/Cenius-ai/changeloom-release-notes-hub-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/changeloom-release-notes-hub?ref=gh&utm_campaign=changeloom-release-notes-hub-astro) |
 | [Ukulele Orchestra Songbook](https://github.com/Cenius-ai/ukulele-orchestra-songbook-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/ukulele-orchestra-songbook-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ukulele-orchestra-songbook?ref=gh&utm_campaign=ukulele-orchestra-songbook-webapp) |
 | [Dyehouse](https://github.com/Cenius-ai/dyehouse-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/dyehouse-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dyehouse?ref=gh&utm_campaign=dyehouse-fastapi) |
 | [Inkwell Dev Blog Theme](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro) | Astro | [GIF](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/inkwell-dev-blog-theme?ref=gh&utm_campaign=inkwell-dev-blog-theme-astro) |
