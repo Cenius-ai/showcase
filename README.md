@@ -85,10 +85,11 @@ _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status 
 
 _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
-**[Open source e-commerce platforms →](categories/ecommerce.md)** (35 apps)
+**[Open source e-commerce platforms →](categories/ecommerce.md)** (36 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Bookswap Neighbourhood Book Exchange](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bookswap-neighbourhood-book-exchange?ref=gh&utm_campaign=bookswap-neighbourhood-book-exchange-webapp) |
 | [Sewing Bee Pattern Swap](https://github.com/Cenius-ai/sewing-bee-pattern-swap-spring-boot) | Spring Boot | [GIF](https://github.com/Cenius-ai/sewing-bee-pattern-swap-spring-boot/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sewing-bee-pattern-swap?ref=gh&utm_campaign=sewing-bee-pattern-swap-spring-boot) |
 | [Stagehand](https://github.com/Cenius-ai/stagehand-phoenix) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/stagehand-phoenix/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stagehand?ref=gh&utm_campaign=stagehand-phoenix) |
 | [Zonebuddy Meeting Time Planner](https://github.com/Cenius-ai/zonebuddy-meeting-time-planner-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/zonebuddy-meeting-time-planner-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/zonebuddy-meeting-time-planner?ref=gh&utm_campaign=zonebuddy-meeting-time-planner-nodejs) |
@@ -217,10 +218,12 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (103 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (105 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Kiln Log](https://github.com/Cenius-ai/kiln-log-flask) | Flask | [GIF](https://github.com/Cenius-ai/kiln-log-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/kiln-log?ref=gh&utm_campaign=kiln-log-flask) |
+| [Throttlegate Rate Limit Console](https://github.com/Cenius-ai/throttlegate-rate-limit-console-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/throttlegate-rate-limit-console-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/throttlegate-rate-limit-console?ref=gh&utm_campaign=throttlegate-rate-limit-console-webapp) |
 | [Bookbindery Signature Board](https://github.com/Cenius-ai/bookbindery-signature-board-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bookbindery-signature-board-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bookbindery-signature-board?ref=gh&utm_campaign=bookbindery-signature-board-webapp) |
 | [Retainr Cohort Explorer](https://github.com/Cenius-ai/retainr-cohort-explorer-julia) | Julia | [GIF](https://github.com/Cenius-ai/retainr-cohort-explorer-julia/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/retainr-cohort-explorer?ref=gh&utm_campaign=retainr-cohort-explorer-julia) |
 | [Sinkhole Ad Block Query Log](https://github.com/Cenius-ai/sinkhole-ad-block-query-log-golang) | Go | [GIF](https://github.com/Cenius-ai/sinkhole-ad-block-query-log-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sinkhole-ad-block-query-log?ref=gh&utm_campaign=sinkhole-ad-block-query-log-golang) |
