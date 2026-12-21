@@ -8,10 +8,11 @@ A curated index of complete, Apache-2.0-licensed applications generated on [ceni
 
 _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status pages._
 
-**[Open source business software →](categories/business-tools.md)** (67 apps)
+**[Open source business software →](categories/business-tools.md)** (68 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Lampwork Bead Bench](https://github.com/Cenius-ai/lampwork-bead-bench-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/lampwork-bead-bench-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/lampwork-bead-bench?ref=gh&utm_campaign=lampwork-bead-bench-webapp) |
 | [Harp Hire Rental Desk](https://github.com/Cenius-ai/harp-hire-rental-desk-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/harp-hire-rental-desk-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/harp-hire-rental-desk?ref=gh&utm_campaign=harp-hire-rental-desk-webapp) |
 | [Donorbase Nonprofit CRM](https://github.com/Cenius-ai/donorbase-nonprofit-crm-spring-boot) | Spring Boot | [GIF](https://github.com/Cenius-ai/donorbase-nonprofit-crm-spring-boot/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/donorbase-nonprofit-crm?ref=gh&utm_campaign=donorbase-nonprofit-crm-spring-boot) |
 | [Rsvpkit Event Guest List](https://github.com/Cenius-ai/rsvpkit-event-guest-list-php) | PHP | [GIF](https://github.com/Cenius-ai/rsvpkit-event-guest-list-php/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rsvpkit-event-guest-list?ref=gh&utm_campaign=rsvpkit-event-guest-list-php) |
@@ -216,10 +217,11 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (102 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (103 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Bookbindery Signature Board](https://github.com/Cenius-ai/bookbindery-signature-board-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bookbindery-signature-board-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bookbindery-signature-board?ref=gh&utm_campaign=bookbindery-signature-board-webapp) |
 | [Retainr Cohort Explorer](https://github.com/Cenius-ai/retainr-cohort-explorer-julia) | Julia | [GIF](https://github.com/Cenius-ai/retainr-cohort-explorer-julia/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/retainr-cohort-explorer?ref=gh&utm_campaign=retainr-cohort-explorer-julia) |
 | [Sinkhole Ad Block Query Log](https://github.com/Cenius-ai/sinkhole-ad-block-query-log-golang) | Go | [GIF](https://github.com/Cenius-ai/sinkhole-ad-block-query-log-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sinkhole-ad-block-query-log?ref=gh&utm_campaign=sinkhole-ad-block-query-log-golang) |
 | [Letterpress Print Shop Orders](https://github.com/Cenius-ai/letterpress-print-shop-orders-golang) | Go | [GIF](https://github.com/Cenius-ai/letterpress-print-shop-orders-golang/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/letterpress-print-shop-orders?ref=gh&utm_campaign=letterpress-print-shop-orders-golang) |
@@ -359,10 +361,11 @@ _Budgeting apps, crypto trackers and money dashboards._
 
 _Blogs, CMSs, galleries, podcasts, video and music apps._
 
-**[Open source CMS and media apps →](categories/content-media.md)** (60 apps)
+**[Open source CMS and media apps →](categories/content-media.md)** (61 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Ukulele Orchestra Songbook](https://github.com/Cenius-ai/ukulele-orchestra-songbook-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/ukulele-orchestra-songbook-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ukulele-orchestra-songbook?ref=gh&utm_campaign=ukulele-orchestra-songbook-webapp) |
 | [Dyehouse](https://github.com/Cenius-ai/dyehouse-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/dyehouse-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dyehouse?ref=gh&utm_campaign=dyehouse-fastapi) |
 | [Inkwell Dev Blog Theme](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro) | Astro | [GIF](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/inkwell-dev-blog-theme?ref=gh&utm_campaign=inkwell-dev-blog-theme-astro) |
 | [Quillpath Product Docs Portal](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro) | Astro | [GIF](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/quillpath-product-docs-portal?ref=gh&utm_campaign=quillpath-product-docs-portal-astro) |
