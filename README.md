@@ -221,10 +221,13 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (115 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (118 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Rulewright Event Agent Scenarios](https://github.com/Cenius-ai/rulewright-event-agent-scenarios-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/rulewright-event-agent-scenarios-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/rulewright-event-agent-scenarios?ref=gh&utm_campaign=rulewright-event-agent-scenarios-webapp) |
+| [Pushpost Notification Topics](https://github.com/Cenius-ai/pushpost-notification-topics-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/pushpost-notification-topics-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/pushpost-notification-topics?ref=gh&utm_campaign=pushpost-notification-topics-webapp) |
+| [Patchday OS Patch Compliance](https://github.com/Cenius-ai/patchday-os-patch-compliance-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/patchday-os-patch-compliance-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/patchday-os-patch-compliance?ref=gh&utm_campaign=patchday-os-patch-compliance-webapp) |
 | [Accessmeter Web Log Analyzer](https://github.com/Cenius-ai/accessmeter-web-log-analyzer-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/accessmeter-web-log-analyzer-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/accessmeter-web-log-analyzer?ref=gh&utm_campaign=accessmeter-web-log-analyzer-webapp) |
 | [Deploydash DORA Metrics](https://github.com/Cenius-ai/deploydash-dora-metrics-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/deploydash-dora-metrics-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/deploydash-dora-metrics?ref=gh&utm_campaign=deploydash-dora-metrics-webapp) |
 | [Topicscope Kafka Partition Explorer](https://github.com/Cenius-ai/topicscope-kafka-partition-explorer-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/topicscope-kafka-partition-explorer-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/topicscope-kafka-partition-explorer?ref=gh&utm_campaign=topicscope-kafka-partition-explorer-webapp) |
