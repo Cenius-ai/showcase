@@ -4,6 +4,7 @@ Feeds, forums and chat platforms — run your own community, own your data. Ever
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [Threadline Topic Chat](https://github.com/Cenius-ai/threadline-topic-chat-webapp) | chat application | Full-stack app | [GIF](https://github.com/Cenius-ai/threadline-topic-chat-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/threadline-topic-chat?ref=gh&utm_campaign=threadline-topic-chat-webapp) |
 | [Commons Forum Board](https://github.com/Cenius-ai/commons-forum-board-nodejs) | social network app | Node.js | [GIF](https://github.com/Cenius-ai/commons-forum-board-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/commons-forum-board?ref=gh&utm_campaign=commons-forum-board-nodejs) |
 | [Iris](https://github.com/Cenius-ai/iris-fastapi) | book social network app | FastAPI | [GIF](https://github.com/Cenius-ai/iris-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/iris?ref=gh&utm_campaign=iris-fastapi) |
 | [TeamChat](https://github.com/Cenius-ai/teamchat-phoenix) | chat application | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/teamchat-phoenix/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/teamchat?ref=gh&utm_campaign=teamchat-phoenix) |
