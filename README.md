@@ -85,10 +85,12 @@ _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status 
 
 _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
-**[Open source e-commerce platforms →](categories/ecommerce.md)** (36 apps)
+**[Open source e-commerce platforms →](categories/ecommerce.md)** (38 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Stampbook](https://github.com/Cenius-ai/stampbook-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stampbook-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stampbook?ref=gh&utm_campaign=stampbook-webapp) |
+| [Taskclock Scheduled Jobs UI](https://github.com/Cenius-ai/taskclock-scheduled-jobs-ui-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/taskclock-scheduled-jobs-ui-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/taskclock-scheduled-jobs-ui?ref=gh&utm_campaign=taskclock-scheduled-jobs-ui-webapp) |
 | [Bookswap Neighbourhood Book Exchange](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bookswap-neighbourhood-book-exchange?ref=gh&utm_campaign=bookswap-neighbourhood-book-exchange-webapp) |
 | [Sewing Bee Pattern Swap](https://github.com/Cenius-ai/sewing-bee-pattern-swap-spring-boot) | Spring Boot | [GIF](https://github.com/Cenius-ai/sewing-bee-pattern-swap-spring-boot/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/sewing-bee-pattern-swap?ref=gh&utm_campaign=sewing-bee-pattern-swap-spring-boot) |
 | [Stagehand](https://github.com/Cenius-ai/stagehand-phoenix) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/stagehand-phoenix/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stagehand?ref=gh&utm_campaign=stagehand-phoenix) |
@@ -218,10 +220,11 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (110 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (111 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Clockmaker Repair Bench](https://github.com/Cenius-ai/clockmaker-repair-bench-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/clockmaker-repair-bench-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/clockmaker-repair-bench?ref=gh&utm_campaign=clockmaker-repair-bench-webapp) |
 | [Backupbeacon Backup Monitor](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/backupbeacon-backup-monitor?ref=gh&utm_campaign=backupbeacon-backup-monitor-webapp) |
 | [Seed Swap Ledger](https://github.com/Cenius-ai/seed-swap-ledger-flask) | Flask | [GIF](https://github.com/Cenius-ai/seed-swap-ledger-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/seed-swap-ledger?ref=gh&utm_campaign=seed-swap-ledger-flask) |
 | [Stained Glass Restoration Desk](https://github.com/Cenius-ai/stained-glass-restoration-desk-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stained-glass-restoration-desk-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stained-glass-restoration-desk?ref=gh&utm_campaign=stained-glass-restoration-desk-webapp) |
