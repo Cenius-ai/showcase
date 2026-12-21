@@ -4,6 +4,7 @@ Blogs, CMSs, galleries, podcast and video apps — publish on your own terms. Ev
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [Ukulele Orchestra Songbook](https://github.com/Cenius-ai/ukulele-orchestra-songbook-webapp) | book music player app | Full-stack app | [GIF](https://github.com/Cenius-ai/ukulele-orchestra-songbook-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/ukulele-orchestra-songbook?ref=gh&utm_campaign=ukulele-orchestra-songbook-webapp) |
 | [Dyehouse](https://github.com/Cenius-ai/dyehouse-fastapi) | recipe manager | FastAPI | [GIF](https://github.com/Cenius-ai/dyehouse-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/dyehouse?ref=gh&utm_campaign=dyehouse-fastapi) |
 | [Inkwell Dev Blog Theme](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro) | garden blog platform | Astro | [GIF](https://github.com/Cenius-ai/inkwell-dev-blog-theme-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/inkwell-dev-blog-theme?ref=gh&utm_campaign=inkwell-dev-blog-theme-astro) |
 | [Quillpath Product Docs Portal](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro) | documentation site | Astro | [GIF](https://github.com/Cenius-ai/quillpath-product-docs-portal-astro/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/quillpath-product-docs-portal?ref=gh&utm_campaign=quillpath-product-docs-portal-astro) |
