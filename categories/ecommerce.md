@@ -4,6 +4,7 @@ Storefronts, marketplaces and booking platforms — full source, ready to self-h
 
 | App | What it is | Stack | Demo | Remix |
 |---|---|---|---|---|
+| [Kayakroute](https://github.com/Cenius-ai/kayakroute-webapp) | appointment scheduling system | Full-stack app | [GIF](https://github.com/Cenius-ai/kayakroute-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/kayakroute?ref=gh&utm_campaign=kayakroute-webapp) |
 | [Stampbook](https://github.com/Cenius-ai/stampbook-webapp) | book marketplace platform | Full-stack app | [GIF](https://github.com/Cenius-ai/stampbook-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stampbook?ref=gh&utm_campaign=stampbook-webapp) |
 | [Taskclock Scheduled Jobs UI](https://github.com/Cenius-ai/taskclock-scheduled-jobs-ui-webapp) | appointment scheduling system | Full-stack app | [GIF](https://github.com/Cenius-ai/taskclock-scheduled-jobs-ui-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/taskclock-scheduled-jobs-ui?ref=gh&utm_campaign=taskclock-scheduled-jobs-ui-webapp) |
 | [Bookswap Neighbourhood Book Exchange](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp) | book marketplace platform | Full-stack app | [GIF](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bookswap-neighbourhood-book-exchange?ref=gh&utm_campaign=bookswap-neighbourhood-book-exchange-webapp) |
