@@ -85,10 +85,11 @@ _CRMs, helpdesks, invoicing, inventory, point-of-sale, hiring boards and status 
 
 _Storefronts, multi-vendor marketplaces, booking and event platforms._
 
-**[Open source e-commerce platforms →](categories/ecommerce.md)** (38 apps)
+**[Open source e-commerce platforms →](categories/ecommerce.md)** (39 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Kayakroute](https://github.com/Cenius-ai/kayakroute-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/kayakroute-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/kayakroute?ref=gh&utm_campaign=kayakroute-webapp) |
 | [Stampbook](https://github.com/Cenius-ai/stampbook-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stampbook-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stampbook?ref=gh&utm_campaign=stampbook-webapp) |
 | [Taskclock Scheduled Jobs UI](https://github.com/Cenius-ai/taskclock-scheduled-jobs-ui-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/taskclock-scheduled-jobs-ui-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/taskclock-scheduled-jobs-ui?ref=gh&utm_campaign=taskclock-scheduled-jobs-ui-webapp) |
 | [Bookswap Neighbourhood Book Exchange](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bookswap-neighbourhood-book-exchange-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bookswap-neighbourhood-book-exchange?ref=gh&utm_campaign=bookswap-neighbourhood-book-exchange-webapp) |
@@ -220,10 +221,11 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (111 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (112 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Focusbloom Deep Work Ledger](https://github.com/Cenius-ai/focusbloom-deep-work-ledger-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/focusbloom-deep-work-ledger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/focusbloom-deep-work-ledger?ref=gh&utm_campaign=focusbloom-deep-work-ledger-webapp) |
 | [Clockmaker Repair Bench](https://github.com/Cenius-ai/clockmaker-repair-bench-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/clockmaker-repair-bench-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/clockmaker-repair-bench?ref=gh&utm_campaign=clockmaker-repair-bench-webapp) |
 | [Backupbeacon Backup Monitor](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/backupbeacon-backup-monitor-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/backupbeacon-backup-monitor?ref=gh&utm_campaign=backupbeacon-backup-monitor-webapp) |
 | [Seed Swap Ledger](https://github.com/Cenius-ai/seed-swap-ledger-flask) | Flask | [GIF](https://github.com/Cenius-ai/seed-swap-ledger-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/seed-swap-ledger?ref=gh&utm_campaign=seed-swap-ledger-flask) |
@@ -443,10 +445,11 @@ _Blogs, CMSs, galleries, podcasts, video and music apps._
 
 _Social feeds, forums, chat and community platforms._
 
-**[Open source social network software →](categories/social.md)** (18 apps)
+**[Open source social network software →](categories/social.md)** (19 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Threadline Topic Chat](https://github.com/Cenius-ai/threadline-topic-chat-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/threadline-topic-chat-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/threadline-topic-chat?ref=gh&utm_campaign=threadline-topic-chat-webapp) |
 | [Commons Forum Board](https://github.com/Cenius-ai/commons-forum-board-nodejs) | Node.js | [GIF](https://github.com/Cenius-ai/commons-forum-board-nodejs/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/commons-forum-board?ref=gh&utm_campaign=commons-forum-board-nodejs) |
 | [Iris](https://github.com/Cenius-ai/iris-fastapi) | FastAPI | [GIF](https://github.com/Cenius-ai/iris-fastapi/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/iris?ref=gh&utm_campaign=iris-fastapi) |
 | [TeamChat](https://github.com/Cenius-ai/teamchat-phoenix) | Elixir/Phoenix | [GIF](https://github.com/Cenius-ai/teamchat-phoenix/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/teamchat?ref=gh&utm_campaign=teamchat-phoenix) |
