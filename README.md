@@ -218,10 +218,13 @@ _Notes, kanban boards, wikis, whiteboards, habit trackers and personal drives._
 
 _Analytics suites, log explorers, IoT panels and monitoring dashboards._
 
-**[Open source dashboard software →](categories/dashboards.md)** (105 apps)
+**[Open source dashboard software →](categories/dashboards.md)** (108 apps)
 
 | App | Stack | Demo | Remix |
 |---|---|---|---|
+| [Stained Glass Restoration Desk](https://github.com/Cenius-ai/stained-glass-restoration-desk-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/stained-glass-restoration-desk-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/stained-glass-restoration-desk?ref=gh&utm_campaign=stained-glass-restoration-desk-webapp) |
+| [Hop Garden Picking Ledger](https://github.com/Cenius-ai/hop-garden-picking-ledger-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/hop-garden-picking-ledger-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/hop-garden-picking-ledger?ref=gh&utm_campaign=hop-garden-picking-ledger-webapp) |
+| [Diskwatch SMART Health Monitor](https://github.com/Cenius-ai/diskwatch-smart-health-monitor-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/diskwatch-smart-health-monitor-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/diskwatch-smart-health-monitor?ref=gh&utm_campaign=diskwatch-smart-health-monitor-webapp) |
 | [Kiln Log](https://github.com/Cenius-ai/kiln-log-flask) | Flask | [GIF](https://github.com/Cenius-ai/kiln-log-flask/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/kiln-log?ref=gh&utm_campaign=kiln-log-flask) |
 | [Throttlegate Rate Limit Console](https://github.com/Cenius-ai/throttlegate-rate-limit-console-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/throttlegate-rate-limit-console-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/throttlegate-rate-limit-console?ref=gh&utm_campaign=throttlegate-rate-limit-console-webapp) |
 | [Bookbindery Signature Board](https://github.com/Cenius-ai/bookbindery-signature-board-webapp) | Full-stack app | [GIF](https://github.com/Cenius-ai/bookbindery-signature-board-webapp/blob/main/.github/media/hero.gif) | [open on cenius.ai](https://cenius.ai/marketplace/p/bookbindery-signature-board?ref=gh&utm_campaign=bookbindery-signature-board-webapp) |
